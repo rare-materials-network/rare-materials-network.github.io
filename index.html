@@ -368,9 +368,71 @@
     transition: background .15s, color .15s;
   }
   .btn-focus:hover { background: var(--ink); border-color: var(--ink); color: var(--white) !important; }
+  .event-btn { display: inline-flex; align-self: flex-start; margin-top: var(--s5); min-height: 48px; align-items: center; padding: var(--s3) var(--s5); background: var(--mint); color: var(--ink) !important; border: 2px solid var(--mint); font-family: var(--head); font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; transition: background .15s, color .15s; }
+  .event-btn:hover { background: transparent; color: var(--mint) !important; }
+  .launch-body { display: flex; flex-direction: column; }
+  .event-link { margin-top: auto; padding-top: var(--s4); font-family: var(--head); font-weight: 700; font-size: 14px; color: var(--ink) !important; text-decoration: underline; text-underline-offset: 3px; }
+  .event-link:hover { color: var(--charcoal) !important; text-decoration-thickness: 2px; }
 </style>
 
 
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "EPSRC RaRE Network+ Launch",
+  "startDate": "2027-01-28T09:00:00+00:00",
+  "endDate": "2027-01-28T17:00:00+00:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "The Royal Society",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6-9 Carlton House Terrace",
+    "addressLocality": "London",
+    "postalCode": "SW1Y 5AG",
+    "addressCountry": "GB"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "RaRE Materials Network+",
+   "url": "https://www.rarenetwork.ac.uk/"
+  },
+  "url": "https://www.eventbrite.com/e/epsrc-rare-network-launch-tickets-2004920062879",
+  "image": "https://www.rarenetwork.ac.uk/assets/royalsociety.png"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "CMOS System-on-Chip Sandpit (Joint SoC Labs event)",
+  "startDate": "2026-12-04T09:30:00+00:00",
+  "endDate": "2026-12-04T17:00:00+00:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "University of Glasgow",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Glasgow",
+    "postalCode": "G12 8QQ",
+    "addressCountry": "GB"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "RaRE Materials Network+",
+   "url": "https://www.rarenetwork.ac.uk/"
+  },
+  "url": "https://www.gla.ac.uk/research/az/cae/events/socworkshop/",
+  "isAccessibleForFree": true
+ }
+]
+</script>
 </head>
 <body>
 
@@ -699,9 +761,10 @@
       <div class="launch-grid">
         <article class="launch-hero">
           <div class="launch-body">
-            <p class="when">Early 2027, The Royal Society, London</p>
+            <p class="when">28 January 2027, The Royal Society, London</p>
             <h3>Network launch event</h3>
-            <p>Our launch event is planned for early 2027 at the Royal Society in London. Programme and registration details will follow.</p>
+            <p>Join us on Thursday 28 January 2027, 9am to 5pm, at the Royal Society, 6-9 Carlton House Terrace, London.</p>
+            <a class="event-btn" href="https://www.eventbrite.com/e/epsrc-rare-network-launch-tickets-2004920062879" target="_blank" rel="noopener">Register on Eventbrite</a>
           </div>
         </article>
         <div class="events">
@@ -709,6 +772,7 @@
             <p class="where">Glasgow</p>
             <h3>Chip Design Team Building, Glasgow, 4/12/2026</h3>
             <p>Partnering with the DBIST-funded SoC Labs, existing and aspiring CMOS chip designers can meet and build teams to bid for chip tapeout support.</p>
+            <a class="event-link" href="https://www.gla.ac.uk/research/az/cae/events/socworkshop/" target="_blank" rel="noopener">Details and registration</a>
           </article>
           <article class="event">
             <p class="where">Glasgow, with IEEE</p>
