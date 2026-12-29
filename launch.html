@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Network Launch, 28 January 2027 | RaRE Materials Network+</title>
 <meta name="description" content="Launch of the EPSRC RaRE Materials Network+ on 28 January 2027 at the Royal Society, London. Keynote by Paul Monks CB, programme on the UK R&D landscape, industry challenge statements and a roundtable led by Doug Paul OBE FREng.">
-<meta name="keywords" content="RaRE Network+ launch, RaRE Materials Network+, EPSRC Network+ launch, Royal Society London event, electronic materials event, electromagnetic materials, UK R&amp;D landscape, Royce Institute, Paul Monks, Doug Paul, Steve Driver, JIVA Materials, Pragmatic Semiconductor, NeuMat, UKRI REACT, REWIRE, NPL, STFC Rutherford Appleton Laboratory, RAL, industry challenge statements, materials network launch 2027">
+<meta name="keywords" content="RaRE Network+ launch, RaRE Materials Network+, EPSRC Network+ launch, Royal Society London event, electronic materials event, electromagnetic materials, UK R&amp;D landscape, Royce Institute, Paul Monks, Doug Paul, Steve Driver, JIVA Materials, NeuMat, UKRI REACT, REWIRE, NPL, Leonardo, STFC Rutherford Appleton Laboratory, RAL, industry challenge statements, materials network launch 2027">
 <meta name="robots" content="index, follow">
 <meta name="author" content="RaRE Materials Network+">
 <link rel="canonical" href="https://www.rarenetwork.ac.uk/launch.html">
@@ -59,10 +59,6 @@
   "performer": [
    {
     "@type": "Person",
-    "name": "Feras Al-Khalil"
-   },
-   {
-    "@type": "Person",
     "name": "Byron Alderman"
    },
    {
@@ -72,6 +68,10 @@
    {
     "@type": "Person",
     "name": "Steve Driver"
+   },
+   {
+    "@type": "Person",
+    "name": "Katie Hore"
    },
    {
     "@type": "Person",
@@ -92,6 +92,10 @@
    {
     "@type": "Person",
     "name": "Douglas Paul"
+   },
+   {
+    "@type": "Person",
+    "name": "Luke Petch"
    },
    {
     "@type": "Person",
@@ -440,11 +444,12 @@
   .launch-head .event-btn { margin-top: 0; }
 
   .speakers { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s7) var(--s5); }
-  .speakers > li { flex: 0 1 calc((100% - 4 * var(--s5)) / 5); min-width: 0; }
-  @media (max-width: 1100px) { .speakers > li { flex-basis: calc((100% - 2 * var(--s5)) / 3); } }
+  .speakers > li { flex: 0 1 calc((100% - 5 * var(--s5)) / 6); min-width: 0; }
+  @media (max-width: 1240px) { .speakers > li { flex-basis: calc((100% - 3 * var(--s5)) / 4); } }
+  @media (max-width: 900px) { .speakers > li { flex-basis: calc((100% - 2 * var(--s5)) / 3); } }
   @media (max-width: 640px) { .speakers { gap: var(--s6) var(--s4); } .speakers > li { flex-basis: calc((100% - var(--s4)) / 2); } }
   .speaker { text-align: center; }
-  .speaker .portrait-sm { width: 168px; height: 168px; border-radius: 50%; overflow: hidden; margin: 0 auto var(--s4); background: var(--mist); display: flex; align-items: center; justify-content: center; }
+  .speaker .portrait-sm { width: 150px; height: 150px; border-radius: 50%; overflow: hidden; margin: 0 auto var(--s4); background: var(--mist); display: flex; align-items: center; justify-content: center; }
   .speaker .portrait-sm img { width: 100%; height: 100%; object-fit: cover; }
   .speaker .portrait-sm.logo { background: var(--white); border: 2px solid var(--mist); }
   .speaker .portrait-sm.logo img { width: 70%; height: auto; object-fit: contain; }
@@ -463,7 +468,59 @@
   .agenda-row.pause h3 { color: var(--mist); font-weight: 400; font-family: var(--sans); }
   .agenda-row.session { border-top: 2px solid var(--copper); }
   .agenda-row.session h3 { color: var(--copper); }
-  .agenda-note { max-width: 920px; margin: var(--s6) auto 0; color: var(--mist); font-size: 15px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .agenda-wrap { max-width: 980px; margin: 0 auto; overflow-x: auto; }
+  .agenda-table { width: 100%; border-collapse: collapse; font-size: 17px; line-height: 1.4; }
+  .agenda-table thead th { text-align: left; font-family: var(--head); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--mint); padding: 0 var(--s4) var(--s3); border-bottom: 2px solid var(--mint); }
+  .agenda-table td { padding: var(--s3) var(--s4); border-bottom: 1px solid rgba(162,211,206,.22); vertical-align: top; color: var(--white); }
+  .agenda-table .t { width: 84px; padding-left: 0; font-family: var(--head); font-weight: 700; color: var(--mint); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .agenda-table thead .t { padding-left: 0; }
+  .agenda-table .what { font-family: var(--head); font-weight: 700; }
+  .agenda-table .who { color: var(--mist); }
+  .agenda-table tr.brk td { color: var(--mist); }
+  .agenda-table tr.brk td.t { color: var(--mint); }
+  .agenda-table tr.brk .what { font-family: var(--sans); font-weight: 400; }
+  .agenda-table tbody.sess { background: rgba(162,211,206,.06); }
+  .agenda-table tr.sess-head th { text-align: left; padding: var(--s4) var(--s4) var(--s2) 0; border-top: 2px solid var(--copper); font-family: var(--head); font-size: 15px; letter-spacing: .06em; text-transform: uppercase; color: var(--copper); }
+  .agenda-table .sess-time { display: inline-block; width: 100px; padding-left: 0; color: var(--copper); font-variant-numeric: tabular-nums; letter-spacing: 0; }
+  .agenda-table tbody.sess tr.sess-head th { padding-left: 0; }
+  .agenda-table tbody.sess td.what { padding-left: var(--s4); }
+  @media (max-width: 640px) {
+    .agenda-table, .agenda-table tbody, .agenda-table tr, .agenda-table td, .agenda-table th { display: block; width: auto; }
+    .agenda-table thead { display: none; }
+    .agenda-table tr { padding: var(--s3) 0; border-bottom: 1px solid rgba(162,211,206,.22); }
+    .agenda-table td { border: 0; padding: 0; }
+    .agenda-table .t:empty { display: none; }
+    .agenda-table tbody.sess td.what { padding-left: 0; }
+    .agenda-table tbody.sess { padding: 0 var(--s3); }
+    .agenda-table .who { font-size: 15px; margin-top: 2px; }
+    .agenda-table tr.sess-head { padding-bottom: 0; border-bottom: 0; }
+    .agenda-table .sess-time { width: auto; margin-right: var(--s3); }
+  }
+  .overview { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--s8); align-items: start; }
+  .overview h2 { color: var(--mint); margin-top: 0; }
+  .overview-text p { color: var(--mist); max-width: 60ch; }
+  .overview-text .lede { color: var(--white); font-size: 21px; line-height: 1.45; }
+  .highlights { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }
+  .highlights li { border-top: 2px solid var(--mint); padding: var(--s4) 0 0; }
+  .highlights h3 { margin: 0 0 var(--s2); font-size: 19px; color: var(--white); }
+  .highlights p { margin: 0; color: var(--mist); font-size: 16px; line-height: 1.5; }
+  .highlights a { color: var(--mint); font-weight: 700; }
+  .highlights .hl-fund { grid-column: 1 / -1; background: var(--copper); border-top: 0; padding: var(--s5) var(--s6); }
+  .highlights .hl-fund h3 { color: var(--charcoal); font-size: 24px; }
+  .highlights .hl-fund p { color: var(--charcoal); font-size: 17px; margin-bottom: var(--s3); }
+  .highlights .hl-fund a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) { .overview { grid-template-columns: 1fr; gap: var(--s6); } }
+  @media (max-width: 560px) { .highlights { grid-template-columns: 1fr; } .highlights .hl-fund { padding: var(--s4); } }
+  .agenda-details { max-width: 980px; margin: 0 auto; }
+  .agenda-details > summary { list-style: none; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: var(--s3); width: max-content; margin: 0 auto var(--s6); min-height: 48px; padding: var(--s3) var(--s6); border: 2px solid var(--mint); color: var(--mint); font-family: var(--head); font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; transition: background .15s, color .15s; }
+  .agenda-details > summary::-webkit-details-marker { display: none; }
+  .agenda-details > summary::after { content: ""; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .2s; }
+  .agenda-details[open] > summary::after { transform: rotate(-135deg) translateY(-3px); }
+  .agenda-details > summary:hover, .agenda-details > summary:focus-visible { background: var(--mint); color: var(--ink); outline: none; }
+  .agenda-details .hide, .agenda-details[open] .show { display: none; }
+  .agenda-details[open] .hide { display: inline; }
+  .agenda-note { max-width: 980px; margin: var(--s4) auto 0; text-align: center; color: var(--mist); font-size: 15px; }
   .launch-cta { text-align: center; }
   .launch-cta p { margin: 0 auto var(--s5); max-width: 620px; color: var(--charcoal); }
   .launch-cta .event-btn.dark { background: var(--ink); border-color: var(--ink); color: var(--white) !important; }
@@ -511,23 +568,41 @@
     </div>
   </section>
 
+
+
+
+
+  <section class="block dark" id="overview">
+    <div class="wrap overview">
+      <div class="overview-text">
+        <h2>About the launch</h2>
+        <p class="lede">Join us at the Royal Society for the launch of the EPSRC-funded Responsible and Resilient Electronic and Electromagnetic Materials Network+.</p>
+        <p>The day brings together academics, industry, government and funders. It is a chance to meet the network, shape its special interest groups and help set the direction of its funding calls.</p>
+      </div>
+      <ul class="highlights">
+        <li class="hl-fund">
+          <h3>Shape the flexible funding calls</h3>
+          <p>Hear the timeline and objectives of the network's flexible funding, and help shape the calls.</p>
+          <a href="index.html#funding">About our funding</a>
+        </li>
+        <li><h3>Network across sectors</h3><p>Meet partners from industry, government, funders and academia.</p></li>
+        <li><h3>Join a special interest group</h3><p>Find out how the SIGs work and how to get involved. <a href="technical.html">See the SIGs</a></p></li>
+        <li><h3>Connect across career stages</h3><p>Build links across disciplines and career stages.</p></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="block light" id="speakers">
     <div class="wrap">
       <header class="section-head center">
-        <h2>Confirmed speakers</h2>
+        <h2>Speakers</h2>
       </header>
       <ul class="speakers">
         <li class="speaker">
-          <div class="portrait-sm mono" aria-hidden="true">RAL</div>
-          <h3>Byron Alderman and Peter Huggard</h3>
-          <p class="aff">STFC Rutherford Appleton Laboratory (RAL)</p>
-          <p class="talk">Invited talk</p>
-        </li>
-        <li class="speaker">
-          <div class="portrait-sm logo"><img src="assets/partners/pragmatic.png" alt="Pragmatic Semiconductor"></div>
-          <h3>Feras Al-Khalil</h3>
-          <p class="aff">VP R&amp;D, Pragmatic Semiconductor</p>
-          <p class="talk">Industry</p>
+          <div class="portrait-sm mono" aria-hidden="true">BA</div>
+          <h3>Byron Alderman</h3>
+          <p class="aff">STFC Rutherford Appleton Laboratory</p>
+          <p class="talk">Challenge statement</p>
         </li>
         <li class="speaker">
           <div class="portrait-sm mono" aria-hidden="true">SD</div>
@@ -536,37 +611,55 @@
           <p class="talk">UK R&amp;D landscape</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm logo"><img src="assets/partners/jiva.png" alt="JIVA Materials"></div>
+          <div class="portrait-sm"><img src="assets/speakers/stevedriver.jpg" alt="Steve Driver" loading="lazy"></div>
           <h3>Steve Driver</h3>
-          <p class="aff">CEO, JIVA Materials, and President, Institute of Circuit Technology (ICT)</p>
+          <p class="aff">CEO, JIVA Materials, and President, Institute of Circuit Technology</p>
           <p class="talk">Industry</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm logo"><img src="assets/partners/npl.png" alt="National Physical Laboratory"></div>
+          <div class="portrait-sm"><img src="assets/speakers/katiehore.jpg" alt="Katie Hore" loading="lazy"></div>
+          <h3>Katie Hore</h3>
+          <p class="aff">REWIRE</p>
+          <p class="talk">UK R&amp;D landscape</p>
+        </li>
+        <li class="speaker">
+          <div class="portrait-sm"><img src="assets/speakers/yoanahristova.jpg" alt="Yoana Hristova" loading="lazy"></div>
           <h3>Yoana Hristova</h3>
           <p class="aff">National Physical Laboratory (NPL)</p>
           <p class="talk">Challenge statement</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm"><img src="assets/team/jeffkettle.jpg" alt="Jeff Kettle"></div>
+          <div class="portrait-sm"><img src="assets/speakers/peterhuggard.jpg" alt="Peter Huggard" loading="lazy"></div>
+          <h3>Peter Huggard</h3>
+          <p class="aff">STFC Rutherford Appleton Laboratory</p>
+          <p class="talk">Challenge statement</p>
+        </li>
+        <li class="speaker">
+          <div class="portrait-sm"><img src="assets/team/jeffkettle.jpg" alt="Jeff Kettle" loading="lazy"></div>
           <h3>Jeff Kettle</h3>
           <p class="aff">UKRI REACT Centre</p>
           <p class="talk">UK R&amp;D landscape</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm"><img src="assets/team/paulmonks.jpg" alt="Paul Monks CB"></div>
+          <div class="portrait-sm"><img src="assets/team/paulmonks.jpg" alt="Paul Monks CB" loading="lazy"></div>
           <h3>Paul Monks CB</h3>
           <p class="aff">Chair, Royce Institute</p>
           <p class="talk">Keynote</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm"><img src="assets/team/dougpaul.jpg" alt="Douglas Paul OBE FREng"></div>
+          <div class="portrait-sm"><img src="assets/team/dougpaul.jpg" alt="Douglas Paul OBE FREng" loading="lazy"></div>
           <h3>Douglas Paul OBE FREng</h3>
           <p class="aff">RAEng Chair in Emerging Technologies and RaRE Co-Lead</p>
           <p class="talk">Roundtable</p>
         </li>
         <li class="speaker">
-          <div class="portrait-sm"><img src="assets/team/mahmoudwagih.jpg" alt="Mahmoud Wagih"></div>
+          <div class="portrait-sm"><img src="assets/speakers/lukepetch.jpg" alt="Luke Petch" loading="lazy"></div>
+          <h3>Luke Petch</h3>
+          <p class="aff">Leonardo</p>
+          <p class="talk">Challenge statement</p>
+        </li>
+        <li class="speaker">
+          <div class="portrait-sm"><img src="assets/team/mahmoudwagih.jpg" alt="Mahmoud Wagih" loading="lazy"></div>
           <h3>Mahmoud Wagih</h3>
           <p class="aff">Principal Investigator, RaRE Network+</p>
           <p class="talk">Network overview</p>
@@ -581,61 +674,53 @@
       <header class="section-head center">
         <h2>Agenda</h2>
       </header>
-      <div class="agenda">
-          <div class="agenda-row">
-            <time>09:30</time>
-            <div><h3>Opening</h3></div>
-          </div>
-          <div class="agenda-row">
-            <time>09:40</time>
-            <div><h3>Welcome and keynote</h3></div>
-          </div>
-          <div class="agenda-row">
-            <time>09:55</time>
-            <div><h3>RaRE Network+ overview</h3></div>
-          </div>
-          <div class="agenda-row pause">
-            <time>11:00</time>
-            <div><h3>Break</h3></div>
-          </div>
-          <div class="agenda-row session">
-            <time>11:30</time>
-            <div><h3>UK R&amp;D landscape</h3></div>
-          </div>
-          <div class="agenda-row pause">
-            <time>13:00</time>
-            <div><h3>Lunch and networking</h3></div>
-          </div>
-          <div class="agenda-row session">
-            <time>14:00</time>
-            <div><h3>Industry</h3></div>
-          </div>
-          <div class="agenda-row session">
-            <time>15:00</time>
-            <div><h3>Collaboration and challenge statements</h3></div>
-          </div>
-          <div class="agenda-row pause">
-            <time>15:30</time>
-            <div><h3>Coffee</h3></div>
-          </div>
-          <div class="agenda-row session">
-            <time>15:45</time>
-            <div><h3>Roundtable: the R&amp;D landscape and opportunities</h3></div>
-          </div>
-          <div class="agenda-row">
-            <time>15:50</time>
-            <div><h3>Group activity</h3></div>
-          </div>
-          <div class="agenda-row">
-            <time>16:30</time>
-            <div><h3>Wrap-up</h3></div>
-          </div>
-          <div class="agenda-row pause">
-            <time>16:40</time>
-            <div><h3>Close</h3></div>
-          </div>
+      <details class="agenda-details">
+        <summary><span class="show">Show the full agenda</span><span class="hide">Hide the agenda</span></summary>
+      <div class="agenda-wrap">
+        <table class="agenda-table">
+          <caption class="visually-hidden">Launch event agenda, 28 January 2027</caption>
+          <thead><tr><th scope="col" class="t">Time</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead>
+          <tbody>
+            <tr><td class="t">09:30</td><td class="what">Opening</td><td class="who"></td></tr>
+            <tr><td class="t">09:40</td><td class="what">Welcome and keynote</td><td class="who">Paul Monks CB, Royce Institute</td></tr>
+            <tr><td class="t">10:00</td><td class="what">RaRE Network+ overview</td><td class="who">Mahmoud Wagih, University of Glasgow</td></tr>
+            <tr class="brk"><td class="t">11:00</td><td class="what">Break</td><td class="who"></td></tr>
+          </tbody>
+          <tbody class="sess">
+            <tr class="sess-head"><th scope="rowgroup" colspan="3"><span class="sess-time">11:30</span>UK R&amp;D landscape</th></tr>
+            <tr><td class="t"></td><td class="what">REWIRE</td><td class="who">Katie Hore, REWIRE</td></tr>
+            <tr><td class="t"></td><td class="what">UKRI REACT Centre</td><td class="who">Jeff Kettle, University of Glasgow</td></tr>
+            <tr><td class="t"></td><td class="what">Neuromorphic materials</td><td class="who">Seb Dixon, NeuMat</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="brk"><td class="t">13:00</td><td class="what">Lunch and networking</td><td class="who"></td></tr>
+          </tbody>
+          <tbody class="sess">
+            <tr class="sess-head"><th scope="rowgroup" colspan="3"><span class="sess-time">14:00</span>Industry</th></tr>
+            <tr><td class="t"></td><td class="what">JIVA Materials</td><td class="who">Steve Driver, CEO, JIVA Materials</td></tr>
+          </tbody>
+          <tbody class="sess">
+            <tr class="sess-head"><th scope="rowgroup" colspan="3"><span class="sess-time">15:10</span>Collaboration and challenge statements</th></tr>
+            <tr><td class="t"></td><td class="what">National Physical Laboratory</td><td class="who">Yoana Hristova, NPL</td></tr>
+            <tr><td class="t"></td><td class="what">STFC Rutherford Appleton Laboratory</td><td class="who">Peter Huggard and Byron Alderman, STFC RAL</td></tr>
+            <tr><td class="t"></td><td class="what">Leonardo</td><td class="who">Luke Petch, Leonardo</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="brk"><td class="t">15:25</td><td class="what">Coffee</td><td class="who"></td></tr>
+          </tbody>
+          <tbody class="sess">
+            <tr class="sess-head"><th scope="rowgroup" colspan="3"><span class="sess-time">15:40</span>Roundtable</th></tr>
+            <tr><td class="t"></td><td class="what">Overview of the R&amp;D landscape and opportunities</td><td class="who">Douglas Paul OBE FREng, University of Glasgow</td></tr>
+            <tr><td class="t">15:50</td><td class="what">Group activity</td><td class="who"></td></tr>
+          </tbody>
+          <tbody>
+            <tr><td class="t">16:30</td><td class="what">Wrap-up</td><td class="who"></td></tr>
+            <tr class="brk"><td class="t">16:40</td><td class="what">Close</td><td class="who"></td></tr>
+          </tbody>
+        </table>
       </div>
-      <p class="agenda-note">Draft programme. Timings and speakers may change.</p>
+      </details>
+      <p class="agenda-note center">Draft programme. Timings may change and further speakers will be announced.</p>
     </div>
   </section>
 
