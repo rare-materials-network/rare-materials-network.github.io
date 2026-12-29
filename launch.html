@@ -512,6 +512,10 @@
   .highlights .hl-fund a { color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 900px) { .overview { grid-template-columns: 1fr; gap: var(--s6); } }
   @media (max-width: 560px) { .highlights { grid-template-columns: 1fr; } .highlights .hl-fund { padding: var(--s4); } }
+  .agenda-panel { margin: var(--s9) auto 0; max-width: 1080px; background: var(--ink); color: var(--white); padding: var(--s7) var(--s7) var(--s6); scroll-margin-top: var(--bar-h); }
+  section.light .agenda-panel h2.agenda-title { color: var(--mint); text-align: center; margin: 0 0 var(--s5); }
+  section.light .agenda-panel a { color: var(--mint); }
+  @media (max-width: 640px) { .agenda-panel { padding: var(--s5) var(--s4); margin-top: var(--s8); } }
   .agenda-details { max-width: 980px; margin: 0 auto; }
   .agenda-details > summary { list-style: none; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: var(--s3); width: max-content; margin: 0 auto var(--s6); min-height: 48px; padding: var(--s3) var(--s6); border: 2px solid var(--mint); color: var(--mint); font-family: var(--head); font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; transition: background .15s, color .15s; }
   .agenda-details > summary::-webkit-details-marker { display: none; }
@@ -522,7 +526,7 @@
   .agenda-details[open] .hide { display: inline; }
   .agenda-note { max-width: 980px; margin: var(--s4) auto 0; text-align: center; color: var(--mist); font-size: 15px; }
   .launch-cta { text-align: center; }
-  .launch-cta p { margin: 0 auto var(--s5); max-width: 620px; color: var(--charcoal); }
+  .launch-cta p { margin: 0 auto var(--s5); max-width: 620px; color: var(--mist); }
   .launch-cta .event-btn.dark { background: var(--ink); border-color: var(--ink); color: var(--white) !important; }
   .launch-cta .event-btn.dark:hover { background: transparent; color: var(--ink) !important; }
   @media (max-width: 600px) {
@@ -666,14 +670,8 @@
         </li>
       </ul>
       <p class="more-speakers">More speakers from research, industry and government will be announced.</p>
-    </div>
-  </section>
-
-  <section class="block dark" id="agenda">
-    <div class="wrap">
-      <header class="section-head center">
-        <h2>Agenda</h2>
-      </header>
+      <div class="agenda-panel" id="agenda">
+      <h2 class="agenda-title">Agenda</h2>
       <details class="agenda-details">
         <summary><span class="show">Show the full agenda</span><span class="hide">Hide the agenda</span></summary>
       <div class="agenda-wrap">
@@ -721,14 +719,16 @@
       </div>
       </details>
       <p class="agenda-note center">Draft programme. Timings may change and further speakers will be announced.</p>
+          </div>
     </div>
   </section>
 
-  <section class="block light launch-cta">
+
+  <section class="block dark launch-cta">
     <div class="wrap">
       <h2>Join us in London</h2>
       <p>Registration is open on Eventbrite.</p>
-      <a class="event-btn dark" href="https://www.eventbrite.com/e/epsrc-rare-network-launch-tickets-2004920062879" target="_blank" rel="noopener">Register on Eventbrite</a>
+      <a class="event-btn" href="https://www.eventbrite.com/e/epsrc-rare-network-launch-tickets-2004920062879" target="_blank" rel="noopener">Register on Eventbrite</a>
     </div>
   </section>
 </main>
